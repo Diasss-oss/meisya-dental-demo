@@ -1,0 +1,470 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #243447;
+    background: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.header {
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #087f8c;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-menu a {
+    color: #243447;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-menu a:hover {
+    color: #087f8c;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: #087f8c;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    color: #667788;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #d9f5f1, #b6e8e7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 130px;
+    flex-shrink: 0;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 22px;
+    background: #087f8c;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #05616b;
+    transform: translateY(-2px);
+}
+
+.btn-light {
+    background: #e8f4f4;
+    color: #087f8c;
+}
+
+.btn-light:hover {
+    background: #d2e9e8;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+.about {
+    background: #f2f9f9;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #667788;
+}
+
+.materials {
+    text-align: center;
+}
+
+.search-box {
+    max-width: 650px;
+    margin: 30px auto 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd7dc;
+    border-radius: 7px;
+    font: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #8bd4d0;
+    border-color: #087f8c;
+}
+
+.search-info {
+    min-height: 25px;
+    color: #667788;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.material-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.material-card {
+    padding: 25px 20px;
+    border: 1px solid #e0ebeb;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+    transition: 0.2s;
+}
+
+.material-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.09);
+}
+
+.card-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.material-card h3 {
+    margin-bottom: 10px;
+}
+
+.material-card p {
+    color: #667788;
+    font-size: 14px;
+    min-height: 68px;
+    margin-bottom: 18px;
+}
+
+.no-results {
+    color: #a33;
+    margin-top: 20px;
+}
+
+.contact {
+    background: #f2f9f9;
+    text-align: center;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto 0;
+    padding: 28px;
+    background: white;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin: 14px 0 7px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    margin-top: 18px;
+}
+
+.form-status {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.footer {
+    padding: 25px 0;
+    text-align: center;
+    background: #123c46;
+    color: white;
+}
+
+.back-to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: #087f8c;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 90;
+}
+
+.back-to-top.show {
+    display: block;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal[hidden] {
+    display: none;
+}
+
+.modal-content {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 35px;
+    border-radius: 13px;
+    text-align: left;
+}
+
+.modal-content h2 {
+    padding-right: 25px;
+    color: #087f8c;
+}
+
+.modal-content p,
+.modal-content li {
+    margin-bottom: 12px;
+}
+
+.modal-content ul {
+    padding-left: 22px;
+}
+
+.modal-close {
+    position: absolute;
+    right: 18px;
+    top: 10px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .material-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-image {
+        width: 220px;
+        height: 220px;
+        font-size: 100px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        padding: 20px;
+        background: white;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 190px;
+        height: 190px;
+        font-size: 90px;
+    }
+
+    .material-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    .search-box input {
+        flex-basis: 100%;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+}
+
+
+/* TOMBOL BACA SELENGKAPNYA - DESAIN MINIMALIS */
+
+.material-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.material-card button {
+    margin-top: auto;
+    align-self: flex-start;
+    background: transparent;
+    border: none;
+    padding: 8px 0;
+    color: #087f8c;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.material-card button::after {
+    content: " →";
+    display: inline-block;
+    margin-left: 4px;
+    transition: transform 0.25s ease;
+}
+
+.material-card button:hover {
+    color: #05616b;
+}
+
+.material-card button:hover::after {
+    transform: translateX(5px);
+}
+
+.material-card button:focus-visible {
+    outline: 2px solid #087f8c;
+    outline-offset: 4px;
+    border-radius: 3px;
+}

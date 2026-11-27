@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meisya Dental | Edukasi Kesehatan Gigi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGASI -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">🦷 Meisya Dental</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Buka menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#materi">Materi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- BERANDA -->
+        <section class="hero container" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">PLATFORM EDUKASI KEDOKTERAN GIGI</p>
+                <h1>Kenali Gigi, Jaga Senyum Masa Depan.</h1>
+                <p>
+                    Pelajari anatomi, penyakit, dan perawatan gigi
+                    melalui materi edukasi yang mudah dipahami.
+                </p>
+                <a href="#materi" class="btn">Mulai Belajar</a>
+            </div>
+
+            <div class="hero-image" aria-label="Ilustrasi gigi">
+                🦷
+            </div>
+        </section>
+
+        <!-- TENTANG -->
+        <section class="about section" id="tentang">
+            <div class="container">
+                <p class="eyebrow">TENTANG KAMI</p>
+                <h2>Belajar Kesehatan Gigi Lebih Mudah</h2>
+                <p class="section-description">
+                    Meisya Dental merupakan website edukasi yang
+                    menyediakan informasi dasar mengenai kesehatan
+                    gigi dan ilmu kedokteran gigi bagi mahasiswa.
+                </p>
+            </div>
+        </section>
+
+        <!-- MATERI -->
+        <section class="materials section" id="materi">
+            <div class="container">
+                <p class="eyebrow">PUSAT PEMBELAJARAN</p>
+                <h2>Materi Edukasi Gigi</h2>
+                <p class="section-description">
+                    Pilih materi untuk membaca penjelasan lebih lanjut.
+                </p>
+
+                <div class="search-box">
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Cari materi, misalnya anatomi..."
+                        aria-label="Cari materi"
+                    >
+                    <button type="button" id="searchButton" class="btn">
+                        Cari
+                    </button>
+                    <button type="button" id="resetSearch" class="btn btn-light">
+                        Reset
+                    </button>
+                </div>
+
+                <p id="searchInfo" class="search-info" aria-live="polite"></p>
+
+                <div class="material-grid" id="materialGrid">
+
+                    <article class="material-card"
+                             data-title="Anatomi Gigi"
+                             data-keywords="anatomi enamel dentin pulpa akar mahkota">
+                        <div class="card-icon">🦷</div>
+                        <h3>Anatomi Gigi</h3>
+                        <p>Mengenal bagian dan struktur penyusun gigi manusia.</p>
+                        <button class="btn detail-button"
+                                data-material="anatomi">
+                            Pelajari
+                        </button>
+                    </article>
+
+                    <article class="material-card"
+                             data-title="Penyakit Gigi"
+                             data-keywords="penyakit karies gigi berlubang gingivitis">
+                        <div class="card-icon">🔬</div>
+                        <h3>Penyakit Gigi</h3>
+                        <p>Mengenal beberapa masalah kesehatan gigi dan mulut.</p>
+                        <button class="btn detail-button"
+                                data-material="penyakit">
+                            Pelajari
+                        </button>
+                    </article>
+
+                    <article class="material-card"
+                             data-title="Perawatan Gigi"
+                             data-keywords="perawatan sikat gigi flossing kebersihan">
+                        <div class="card-icon">🪥</div>
+                        <h3>Perawatan Gigi</h3>
+                        <p>Memahami kebiasaan menjaga kebersihan gigi dan mulut.</p>
+                        <button class="btn detail-button"
+                                data-material="perawatan">
+                            Pelajari
+                        </button>
+                    </article>
+
+                    <article class="material-card"
+                             data-title="Ilmu Kedokteran Gigi"
+                             data-keywords="kedokteran dokter gigi pemeriksaan diagnosis">
+                        <div class="card-icon">👩‍⚕️</div>
+                        <h3>Ilmu Kedokteran Gigi</h3>
+                        <p>Mengenal bidang ilmu dan pemeriksaan kedokteran gigi.</p>
+                        <button class="btn detail-button"
+                                data-material="kedokteran">
+                            Pelajari
+                        </button>
+                    </article>
+
+                </div>
+
+                <p id="noResults" class="no-results" hidden>
+                    Materi tidak ditemukan. Coba kata kunci lain.
+                </p>
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section class="contact section" id="kontak">
+            <div class="container">
+                <p class="eyebrow">HUBUNGI KAMI</p>
+                <h2>Kirim Pesan</h2>
+                <p class="section-description">
+                    Isi formulir berikut untuk menyampaikan pertanyaan
+                    atau masukan.
+                </p>
+
+                <form id="contactForm" class="contact-form">
+                    <label for="name">Nama lengkap</label>
+                    <input type="text" id="name"
+                           placeholder="Masukkan nama Anda" required>
+
+                    <label for="email">Alamat email</label>
+                    <input type="email" id="email"
+                           placeholder="nama@email.com" required>
+
+                    <label for="message">Pesan</label>
+                    <textarea id="message" rows="5"
+                              placeholder="Tulis pesan Anda..." required></textarea>
+
+                    <button type="submit" class="btn">
+                        Kirim Pesan
+                    </button>
+
+                    <p id="formStatus" class="form-status"
+                       aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Meisya Dental. Website Edukasi Kesehatan Gigi.</p>
+        </div>
+    </footer>
+
+    <!-- TOMBOL KEMBALI KE ATAS -->
+    <button id="backToTop" class="back-to-top"
+            aria-label="Kembali ke atas" title="Kembali ke atas">
+        ↑
+    </button>
+
+    <!-- JENDELA DETAIL MATERI -->
+    <div class="modal" id="materialModal"
+         role="dialog" aria-modal="true"
+         aria-labelledby="modalTitle" hidden>
+        <div class="modal-content">
+            <button id="closeModal" class="modal-close"
+                    aria-label="Tutup">×</button>
+            <h2 id="modalTitle">Judul Materi</h2>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    
+    <!-- Library Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Koneksi database -->
+    <script src="supabase.js"></script>
+
+    <!-- JavaScript utama -->
+    <script src="script.js"></script>
+
+</body>
+</html>
